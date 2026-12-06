@@ -1,9 +1,11 @@
 # Smart Telangana Government Services Assistant
 
 ## Project Overview
+
 Smart Telangana Government Services Assistant is a student-developed web application built using Python and Flask. It helps users explore information about various Telangana Government services through a simple, organized and user-friendly interface.
 
 ## Features
+
 - Explore 18 government service categories.
 - Browse information about 53 government services.
 - Search for government schemes and services.
@@ -17,31 +19,13 @@ Smart Telangana Government Services Assistant is a student-developed web applica
 - Responsive user interface.
 
 ## Technologies Used
+
 - **Backend:** Python, Flask
 - **Frontend:** HTML, CSS
 - **Database:** SQLite
 - **Security:** Werkzeug password hashing, Flask-WTF CSRF protection
 - **Tools:** Visual Studio Code, Git, GitHub
 
-## Project Structure
-```text
-government-services-assistant/
-│
-├── app.py
-├── database.py
-├── .gitignore
-│
-├── templates/
-│   ├── index.html
-│   ├── category.html
-│   ├── details.html
-│   ├── results.html
-│   ├── login.html
-│   ├── register.html
-│   ├── profile.html
-│   ├── forgot_password.html
-│   └── reset
-```
 ## Live Demo
 
 [Open Smart Telangana Government Services Assistant](https://smart-telangana-government-services.onrender.com)
@@ -49,5 +33,7 @@ government-services-assistant/
 ## Screenshots
 
 ![Homepage](smart-telangana-government-services.onrender.com__utm_source=chatgpt.com.png)
+
 ![Scholarship Search](scholarship-search.png.png)
+
 ![Service Details](service-details.png.png)
