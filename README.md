@@ -50,4 +50,4 @@ government-services-assistant/
 
 ![Homepage](smart-telangana-government-services.onrender.com__utm_source=chatgpt.com.png)
 ![Scholarship Search](scholarship-search.png.png)
-![Service Details](service-details.png)
+![Service Details](service-details.png.png)
