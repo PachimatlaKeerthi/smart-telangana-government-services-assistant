@@ -41,3 +41,12 @@ government-services-assistant/
 │   ├── profile.html
 │   ├── forgot_password.html
 │   └── reset
+```
+## Live Demo
+
+[Open Smart Telangana Government Services Assistant](https://smart-telangana-government-services.onrender.com)
+
+## Screenshots
+
+![Homepage](smart-telangana-government-services.onrender.com__utm_source=chatgpt.com.png)
+
